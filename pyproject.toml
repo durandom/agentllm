@@ -1,6 +1,6 @@
 [project]
 dependencies = [
-  "agno>=2.2.10",
+  "agno>=2.3.24",
   "jira>=3.0.0",
   "litellm[proxy]>=1.83.7",
   "loguru>=0.7.0",

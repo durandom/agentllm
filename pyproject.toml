@@ -2,7 +2,8 @@
 dependencies = [
   "agno>=2.3.24",
   "jira>=3.0.0",
-  "litellm[proxy]>=1.83.7",
+  "cryptography>=46.0.7",
+  "litellm[proxy]>=1.84.0",
   "loguru>=0.7.0",
   "sqlalchemy>=2.0.0",
   "google-genai>=0.2.0",
